@@ -8,3 +8,11 @@ def calculo_pago(horas, sueldo):
         print("ERROR: Ingresar valores numericos")
     except ValueError as error:
         print(error)
+def calculo_bono(sueldo):
+    try:
+        n_sueldo = sueldo + 113
+        return n_sueldo
+    except TypeError:
+        print("Ingresa datos correctos")
+    except ValueError as error:
+        print(error)

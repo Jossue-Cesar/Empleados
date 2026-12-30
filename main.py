@@ -18,7 +18,9 @@ while True:
     elif option == 2:
         id = int(input("Ingresa el id -> "))
         actualizar_empleado(e1.nombre,e1.sueldo,id)
-        
-
+    elif option == 3:
+        listar_empleado()
+    elif option == 4:
+        pass
     else:
         print("Ingresa un numero valido")
