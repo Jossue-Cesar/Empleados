@@ -1,11 +1,12 @@
 from models.empleado import Empleado
-from repositories.empleado_repository import registrar_empleado,listar_empleado
+from repositories.empleado_repository import registrar_empleado,listar_empleado,actualizar_empleado
 
 while True:
     print("[1] Registro Empleado\n")
     print("[2] Modificar Empleado\n")
-    print("[3] Eliminar Empleado\n")
-    print("[4] Salir\n")
+    print("[3] Ver Empleado\n")
+    print("[4] Eliminar Empleado\n")
+    print("[5] Salir")
     option = int(input(">"))
 
     if option == 1:
@@ -15,6 +16,9 @@ while True:
         registrar_empleado(e1.nombre,e1.sueldo)
         print(f"{e1.nombre} registrado correctamente")
     elif option == 2:
+        id = int(input("Ingresa el id -> "))
+        actualizar_empleado(e1.nombre,e1.sueldo,id)
         
+
     else:
         print("Ingresa un numero valido")

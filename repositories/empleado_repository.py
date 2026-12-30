@@ -39,7 +39,8 @@ def eliminar_empleado(id, nombre):
     try:
         cursor = conexion.cursor()
         cursor.execute(
-            "DELETE FROM"
+            "DELETE FROM empleados WHERE id = ? and nombre = ? "
+            (id, nombre),
         )
         conexion.commit()
     except sqlite3.Error as e:
