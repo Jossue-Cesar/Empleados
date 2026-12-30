@@ -1,6 +1,9 @@
 from models.empleado import Empleado
-from utils.calculos import calculo_pago
-e1 = Empleado('Roberto', 2600, 5)
-e1.mostrar_info()
-resultado = calculo_pago(e1.horas_trabajadas,e1.sueldo)
-print(resultado)
+from repositories.empleado_repository import registrar_empleado,listar_empleado
+
+"""nombre = input("Nombre[>]")
+sueldo = input("Sueldo[>]")
+e1 = Empleado(nombre,sueldo)
+registrar_empleado(e1.nombre,e1.sueldo)"""
+for nombre,sueldo in listar_empleado():
+    print(nombre,sueldo)
