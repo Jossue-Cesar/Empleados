@@ -34,3 +34,13 @@ def actualizar_empleado(id, nombre, sueldo):
         print(e)
     finally:
         conexion.close()
+def eliminar_empleado(id, nombre):
+    conexion = conectar()
+    try:
+        cursor = conexion.cursor()
+        cursor.execute(
+            "DELETE FROM"
+        )
+        conexion.commit()
+    except sqlite3.Error as e:
+        conexion.rollback()
