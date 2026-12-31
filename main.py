@@ -1,5 +1,5 @@
 from models.empleado import Empleado
-from repositories.empleado_repository import registrar_empleado,listar_empleado,actualizar_empleado
+from repositories.empleado_repository import *
 
 while True:
     print("[1] Registro Empleado\n")
@@ -21,6 +21,10 @@ while True:
     elif option == 3:
         listar_empleado()
     elif option == 4:
-        pass
+        id = int(input("ID -> "))
+        eliminar_empleado(id, e1.nombre)
+    elif option == 5:
+        print("Saliendo......")
+        break
     else:
         print("Ingresa un numero valido")
